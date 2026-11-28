@@ -614,17 +614,17 @@
       "id": "starlink-black-friday-2026-11",
       "provider": "Starlink",
       "category": "Home Internet",
-      "title": "Black Friday: 50% off Residential service",
-      "summary": "Starlink is offering 50% off Residential service for Black Friday in select areas. Ends November 30, 2026. Residential plan prices are address-specific and were not verified in this check; this entry covers the promotion only.",
-      "eligibility": "Select areas only; availability and pricing are confirmed by service address on starlink.com. Ends November 30, 2026.",
+      "title": "Black Friday: 50% off the Residential kit with service plan purchase",
+      "summary": "Starlink is offering 50% off the Residential kit with a service plan purchase for Black Friday in select areas. Ends November 30, 2026. Residential plan prices are address-specific and were not verified in this check; this entry covers the promotion only.",
+      "eligibility": "Select areas only; service plan purchase required; availability and pricing are confirmed by service address on starlink.com. Ends November 30, 2026.",
       "first_seen": "2026-11-27",
-      "last_verified": "2026-11-27",
+      "last_verified": "2026-11-28",
       "end_date": "2026-11-30",
       "status": "current",
       "source": "https://www.starlink.com/residential",
       "affiliate_url": null,
       "affiliate_label": null,
-      "verification_note": "Confirmed November 27, 2026 on starlink.com/residential during the weekly deep audit, the first day Starlink pages rendered since November 4, 2026. Promotion only: Residential base prices remain address-gated and unverified, so the Starlink provider record's last_verified stays 2026-11-03."
+      "verification_note": "Confirmed November 27, 2026 on starlink.com/residential during the weekly deep audit, the first day Starlink pages rendered since November 4, 2026. Wording corrected November 28, 2026: the offer is 50% off the Residential kit with service plan purchase, not 50% off the service itself. Promotion only: Residential base prices remain address-gated and unverified, so the Starlink provider record's last_verified stays 2026-11-03."
     }
   ]
 }
