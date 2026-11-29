@@ -184,16 +184,16 @@
       "provider": "US Mobile",
       "category": "Wireless",
       "title": "Black Friday BFXL: 18 months of Unlimited Premium for $288",
-      "summary": "Black Friday only, November 27, 2026 (11 AM to 11:59 PM ET): pay $288 upfront for 18 months of Unlimited Premium (regular price $585), about $16/mo, with unlimited priority data, 50 GB/mo hotspot on all networks, 20 GB roaming in 180+ countries and a free smartwatch plan on Warp. Taxes and fees included. Enter promo code BFXL at checkout.",
-      "eligibility": "November 27, 2026 only, 11 AM to 11:59 PM ET. New lines that port in a number only; VoIP numbers do not qualify, and new-number activations are not eligible. The ported-in line must not have been active on US Mobile in the last 30 days, and the line must be activated within 90 days. Limit 4 per household. $288 paid upfront for 18 months; renews at full price after 18 months at the regular annual Unlimited Premium price ($390/yr). Plans purchased via BFXL are giftable; tile sharing is limited to 4 plans per account.",
+      "summary": "Black Friday deal extended through Cyber Monday, November 30, 2026: pay $288 upfront for 18 months of Unlimited Premium (regular price $585), about $16/mo, with unlimited priority data, 50 GB/mo hotspot on all networks, 20 GB roaming in 180+ countries and a free smartwatch plan on Warp. Taxes and fees included. Enter promo code BFXL at checkout.",
+      "eligibility": "Originally November 27, 2026 only; extended through Cyber Monday, November 30, 2026 (live countdown on usmobile.com/plans). New lines that port in a number only; VoIP numbers do not qualify, and new-number activations are not eligible. The ported-in line must not have been active on US Mobile in the last 30 days, and the line must be activated within 90 days. Limit 4 per household. $288 paid upfront for 18 months; renews at full price after 18 months at the regular annual Unlimited Premium price ($390/yr). Plans purchased via BFXL are giftable; tile sharing is limited to 4 plans per account.",
       "first_seen": "2026-11-27",
-      "last_verified": "2026-11-27",
-      "end_date": "2026-11-27",
+      "last_verified": "2026-11-29",
+      "end_date": "2026-11-30",
       "status": "current",
       "source": "https://www.usmobile.com/black-friday-deals",
       "affiliate_url": null,
       "affiliate_label": null,
-      "verification_note": "Verified live November 27, 2026 on official US Mobile sources: usmobile.com/black-friday-deals states $288 paid upfront for 18 months, port-ins only, VoIP providers excluded, limit 4 per household, renews at $390/yr, 11 AM to 11:59 PM ET on November 27, 2026; the promo-archive Black Friday full terms state the promo code BFXL must be entered at checkout, activation within 90 days, the line must not have been active on US Mobile in the last 30 days, 50 GB/mo hotspot, and that BFXL plans are giftable. Promo archive lists Black Friday under Current Plan Offers, November 27, 2026 only. Sources: https://www.usmobile.com/black-friday-deals and https://www.usmobile.com/promo-archive"
+      "verification_note": "Verified live November 27, 2026 on official US Mobile sources: usmobile.com/black-friday-deals states $288 paid upfront for 18 months, port-ins only, VoIP providers excluded, limit 4 per household, renews at $390/yr, 11 AM to 11:59 PM ET on November 27, 2026; the promo-archive Black Friday full terms state the promo code BFXL must be entered at checkout, activation within 90 days, the line must not have been active on US Mobile in the last 30 days, 50 GB/mo hotspot, and that BFXL plans are giftable. Promo archive lists Black Friday under Current Plan Offers, November 27, 2026 only. Sources: https://www.usmobile.com/black-friday-deals and https://www.usmobile.com/promo-archive Extended November 29, 2026: US Mobile extended the BFXL offer through Cyber Monday with a live countdown on usmobile.com/plans, ending about November 30, 2026, 11:59 PM ET; end_date updated to 2026-11-30. Source: https://www.usmobile.com/plans"
     },
     {
       "id": "viasat-max-easycare-2026-10",
@@ -614,17 +614,17 @@
       "id": "starlink-black-friday-2026-11",
       "provider": "Starlink",
       "category": "Home Internet",
-      "title": "Black Friday: 50% off the Residential kit with service plan purchase",
-      "summary": "Starlink is offering 50% off the Residential kit with a service plan purchase for Black Friday in select areas. Ends November 30, 2026. Residential plan prices are address-specific and were not verified in this check; this entry covers the promotion only.",
-      "eligibility": "Select areas only; service plan purchase required; availability and pricing are confirmed by service address on starlink.com. Ends November 30, 2026.",
+      "title": "Black Friday: 50% off Residential in select areas (kit or service)",
+      "summary": "Starlink is offering 50% off Residential for Black Friday in select areas; its page alternates between 50% off the Residential kit with a service plan purchase and 50% off Residential service, so the discounted item varies. Ends November 30, 2026. Residential plan prices are address-specific and were not verified in this check; this entry covers the promotion only.",
+      "eligibility": "Select areas only; whether the 50% discount applies to the kit (with a service plan purchase) or to the service varies \u2014 availability, pricing, and the exact offer are confirmed by service address on starlink.com. Ends November 30, 2026.",
       "first_seen": "2026-11-27",
-      "last_verified": "2026-11-28",
+      "last_verified": "2026-11-29",
       "end_date": "2026-11-30",
       "status": "current",
       "source": "https://www.starlink.com/residential",
       "affiliate_url": null,
       "affiliate_label": null,
-      "verification_note": "Confirmed November 27, 2026 on starlink.com/residential during the weekly deep audit, the first day Starlink pages rendered since November 4, 2026. Wording corrected November 28, 2026: the offer is 50% off the Residential kit with service plan purchase, not 50% off the service itself. Promotion only: Residential base prices remain address-gated and unverified, so the Starlink provider record's last_verified stays 2026-11-03."
+      "verification_note": "Confirmed November 27, 2026 on starlink.com/residential during the weekly deep audit, the first day Starlink pages rendered since November 4, 2026. Wording corrected November 28, 2026: the offer is 50% off the Residential kit with service plan purchase, not 50% off the service itself. Promotion only: Residential base prices remain address-gated and unverified, so the Starlink provider record's last_verified stays 2026-11-03. Wording conflict confirmed November 29, 2026: the live hero on starlink.com/residential read '50% off Residential service in select areas \u2014 OFFER ENDS NOVEMBER 30' with no kit wording, while the November 28, 2026 check showed the kit wording; Starlink appears to rotate both versions, so the entry now covers both rather than picking one."
     }
   ]
 }
