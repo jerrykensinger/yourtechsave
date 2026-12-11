@@ -8,7 +8,7 @@
     {
       "id": "visible",
       "name": "Visible",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-11",
       "official_plans_url": "https://www.visible.com/m/plans",
       "affiliate_url": null,
       "affiliate_label": null,
@@ -53,7 +53,7 @@
     {
       "id": "verizon",
       "name": "Verizon",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-11",
       "official_plans_url": "https://www.verizon.com/support/current-unlimited-plans/",
       "affiliate_url": null,
       "affiliate_label": null,
@@ -84,24 +84,30 @@
         {
           "name": "Unlimited Welcome",
           "standard_monthly_price": null,
-          "pricing_note": "See official pricing for current line-count pricing"
+          "pricing_note": "Standard per-line pricing with Auto Pay and paper-free billing: $65/$55/$40/$30 for 1/2/3/4+ lines; $10/line/month more without Auto Pay. Taxes and fees extra. Temporary account credits are separate and not included.",
+          "display_price": "$30/line with 4+ lines",
+          "source": "https://www.verizon.com/plans/unlimited/myplan/"
         },
         {
           "name": "Unlimited Plus",
           "standard_monthly_price": null,
-          "pricing_note": "See official pricing for current line-count pricing"
+          "pricing_note": "Standard per-line pricing with Auto Pay and paper-free billing: $80/$70/$55/$45 for 1/2/3/4+ lines; $10/line/month more without Auto Pay. Taxes and fees extra. Temporary account credits are separate and not included.",
+          "display_price": "$45/line with 4+ lines",
+          "source": "https://www.verizon.com/plans/unlimited/myplan/"
         },
         {
           "name": "Unlimited Ultimate",
           "standard_monthly_price": null,
-          "pricing_note": "See official pricing for current line-count pricing"
+          "pricing_note": "Standard per-line pricing with Auto Pay and paper-free billing: $95/$85/$70/$60 for 1/2/3/4+ lines; $10/line/month more without Auto Pay. Taxes and fees extra. Temporary account credits are separate and not included.",
+          "display_price": "$60/line with 4+ lines",
+          "source": "https://www.verizon.com/plans/unlimited/myplan/"
         }
       ]
     },
     {
       "id": "us-mobile",
       "name": "US Mobile",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-11",
       "official_plans_url": "https://www.usmobile.com/plans",
       "affiliate_url": null,
       "affiliate_label": null,
@@ -156,7 +162,7 @@
     {
       "id": "mint-mobile",
       "name": "Mint Mobile",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-11",
       "official_plans_url": "https://www.mintmobile.com/phone-plans/12-month-plans/",
       "affiliate_url": null,
       "affiliate_label": null,
@@ -212,7 +218,7 @@
     {
       "id": "att",
       "name": "AT&T",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-11",
       "official_plans_url": "https://www.att.com/plans/wireless-b/",
       "affiliate_url": null,
       "affiliate_label": null,
@@ -287,7 +293,7 @@
     {
       "id": "t-mobile",
       "name": "T-Mobile",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-11",
       "official_plans_url": "https://www.t-mobile.com/cell-phone-plans",
       "affiliate_url": null,
       "affiliate_label": null,
